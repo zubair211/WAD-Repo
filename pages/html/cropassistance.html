@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Crop Assistant | AgriAI
+  </title>
+  <link href="../../index.css" rel="stylesheet"/>
+  <link href="../../css/cropassistance.css" rel="stylesheet"/>
+  <script defer="" src="../../index.js">
+  </script>
+  <script defer="" src="../../js/cropassistance.js">
+  </script>
+ </head>
+ <body>
+  <div data-site-header="">
+  </div>
+  <main class="page-shell">
+   <div class="section-heading">
+    <h1>
+     AI Crop Assistance
+    </h1>
+    <p>
+     Select a crop and describe what you observe in the field.
+    </p>
+   </div>
+   <div class="crop-assistant-layout">
+    <section class="content-panel">
+     <h2>
+      Enter crop details
+     </h2>
+     <form class="form-stack" id="cropForm">
+      <label for="cropType">
+       Crop type
+      </label>
+      <select id="cropType" required="">
+       <option value="">
+        Choose a crop
+       </option>
+       <option>
+        Wheat
+       </option>
+       <option>
+        Rice
+       </option>
+       <option>
+        Maize
+       </option>
+       <option>
+        Cotton
+       </option>
+       <option>
+        Sugarcane
+       </option>
+       <option>
+        Aloe Vera
+       </option>
+      </select>
+      <label for="symptoms">
+       Symptoms (optional)
+      </label>
+      <textarea id="symptoms" placeholder="Describe leaf colour, spots, insects or growth issues" rows="5"></textarea>
+      <label for="fieldImage">
+       Upload field image (optional)
+      </label>
+      <input accept="image/*" id="fieldImage" type="file"/>
+      <button class="primary-link" type="submit">
+       Get guidance
+      </button>
+     </form>
+    </section>
+    <section class="content-panel">
+     <h2>
+      Guidance preview
+     </h2>
+     <img alt="Example crop leaf image" data-src="../../assets/images/img1.webp"/>
+     <div aria-live="polite" class="notice" id="guidance">
+      Your general crop guidance will appear here after you submit the form.
+     </div>
+     <p>
+      <strong>
+       Note:
+      </strong>
+      This is a front-end demonstration, not a diagnosis. Confirm treatment with a local agriculture expert.
+     </p>
+    </section>
+   </div>
+  </main>
+  <div data-site-footer="">
+  </div>
+ </body>
+</html>
